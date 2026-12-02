@@ -1,0 +1,10 @@
+﻿{
+  "Name": "Item Compass",
+  "Author": "Ruan",
+  "Version": "1.3.0",
+  "Description": "Mostra setas na borda da tela apontando para forrageáveis, pontos de artefato, colheitas e máquinas prontas, monstros, minérios, gemas, escadas e pedras que soltam escada no mapa atual.",
+  "UniqueID": "Ruan.ItemCompass",
+  "EntryDll": "ItemCompass.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": []
+}

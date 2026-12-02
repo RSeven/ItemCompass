@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>ItemCompass</AssemblyName>
+    <RootNamespace>ItemCompass</RootNamespace>
+    <Version>1.3.0</Version>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Optional: if this folder doesn't exist, ModBuildConfig finds the game on its own. -->
+    <GamePath Condition="Exists('D:\SteamLibrary\steamapps\common\Stardew Valley')">D:\SteamLibrary\steamapps\common\Stardew Valley</GamePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.4.0" />
+  </ItemGroup>
+
+</Project>
