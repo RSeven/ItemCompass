@@ -2,7 +2,9 @@
 
 A [SMAPI](https://smapi.io/) mod for Stardew Valley 1.6 that draws arrows at the edge of the screen pointing to useful things on the current map, and predicts what each rock in the mines will drop.
 
-*[Português abaixo](#português)*
+![alt text](20261202023615_1.jpg)
+
+![alt text](20261202024017_1.jpg)
 
 ## Features
 
@@ -37,11 +39,3 @@ dotnet build -c Release
 ## Configuration
 
 All options are in `config.json` (see `ModConfig.cs`): toggle key, which categories to show, ladder/drop prediction, HUD avoidance, maximum distance, merge radius and scan interval.
-
----
-
-## Português
-
-Mod de [SMAPI](https://smapi.io/) para Stardew Valley 1.6. Ele mostra setas na borda da tela apontando para forrageáveis, pontos de artefato, colheitas e máquinas prontas, monstros, minérios, gemas e escadas. Ele também prevê o que cada pedra das minas vai soltar e qual pedra vai abrir a escada, porque o jogo sorteia com uma semente fixa (posição, andar, dia e save).
-
-**Instalação:** instale o SMAPI 4.x e copie a pasta do mod para `Stardew Valley/Mods`. A tecla `F7` liga e desliga o overlay. As opções ficam em `config.json`.
